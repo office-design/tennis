@@ -1,0 +1,32 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:#f8fafc;color:#0f172a}
+.container{max-width:1100px;margin:0 auto;padding:16px}
+.header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:12px}
+.header h1{margin:0 0 6px 0;font-size:24px}
+.header-actions{display:flex;gap:8px}
+.file-label{background:#111827;color:#fff;padding:8px 12px;border-radius:8px;cursor:pointer}
+.file-label input{display:none}
+.header-actions button{padding:8px 12px;border-radius:8px;border:1px solid #cbd5e1;background:#fff;cursor:pointer}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px}
+.settings .row{display:grid;grid-template-columns:1fr 1fr 2fr;gap:12px;align-items:end}
+.field{display:flex;flex-direction:column;gap:6px}
+input[type=number], select, input[type=text]{padding:8px;border:1px solid #cbd5e1;border-radius:8px;background:#fff}
+.hint{color:#64748b;font-size:12px;align-self:center}
+.grid{display:grid;grid-template-columns:280px 1fr;gap:12px;margin-top:12px}
+.muted{color:#64748b}
+.leader{margin:8px 0}
+.table-wrapper{overflow:auto;background:#fff;border:1px solid #e2e8f0;border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px;border-bottom:1px solid #e2e8f0;text-align:center}
+th{text-align:left;background:#f1f5f9;color:#334155}
+.match-card{border:1px solid #e2e8f0;border-radius:12px;background:#fff;padding:12px;margin-bottom:10px}
+.match-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px}
+.badge.pending{background:#f1f5f9;color:#334155}
+.badge.win{background:#dcfce7;color:#166534}
+.badge.lose{background:#fee2e2;color:#991b1b}
+.set-row{display:flex;align-items:center;gap:6px;margin:4px 0}
+.set-row input{width:64px}
+.btn{padding:6px 10px;border-radius:8px;border:1px solid #cbd5e1;background:#fff;cursor:pointer}
+.btn.secondary{background:#f8fafc}
+.footer{margin-top:16px;font-size:12px}
+code{background:#f1f5f9;padding:2px 6px;border-radius:6px}

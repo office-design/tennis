@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spielplan · Tennis-Doppel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <h1>Spielplan · Tennis-Doppel</h1>
+        <p>CSV importieren → Spieler wählen → Termine & Gegner → Ergebnisse (Tennis-Sets) eintragen → Tabelle & Gesamtsieger.</p>
+      </div>
+      <div class="header-actions">
+        <label class="file-label">
+          <input type="file" id="csvInput" accept=".csv" />
+          CSV importieren
+        </label>
+        <button id="exportBtn">Ergebnisse exportieren</button>
+      </div>
+    </header>
+
+    <section class="settings card">
+      <div class="row">
+        <div class="col">
+          <label for="pointsWin">Punkte für Sieg</label>
+          <input type="number" id="pointsWin" value="2" />
+        </div>
+        <div class="col">
+          <label for="pointsLoss">Punkte für Niederlage</label>
+          <input type="number" id="pointsLoss" value="0" />
+        </div>
+        <div class="col hint">
+          Tennis-Set-Regeln: 6 mit 2 Abstand; 7–5/7–6; ab 8 nur mit 2 Abstand.
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <aside class="card">
+        <div class="field">
+          <label for="playerSelect">Spieler auswählen</label>
+          <select id="playerSelect">
+            <option value="">– Spieler –</option>
+          </select>
+        </div>
+        <p class="muted">Tipp: Nutze die CSV <code>spielplan_unique_WE_rule.csv</code>.</p>
+      </aside>
+
+      <main id="matchesArea"></main>
+    </section>
+
+    <section class="table-area">
+      <h2>Tabelle & Gesamtsieger</h2>
+      <div id="leaderBox" class="leader muted"></div>
+      <div class="table-wrapper">
+        <table id="tableStats">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Spieler</th>
+              <th>MP</th>
+              <th>S</th>
+              <th>N</th>
+              <th>Sätze</th>
+              <th>Spiele</th>
+              <th>Punkte</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="footer muted">
+      Daten bleiben lokal im Browser (localStorage). Kein Build, keine Installation – einfach diese Seite öffnen.
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
